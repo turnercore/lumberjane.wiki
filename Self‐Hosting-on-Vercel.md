@@ -1,0 +1,1 @@
+Guide to cone the repo and host on vercel. Need to provide documentation on what environment variables to go for and how to set up the supabase.
