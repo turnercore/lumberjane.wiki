@@ -1,0 +1,1 @@
+Describe the supabase database, and how to set it up. Give links to exact SQL queries to create the database, permissions, etc.
